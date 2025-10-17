@@ -19,6 +19,13 @@ abstract class Shape {
 // Абстрактный класс можно наследовать ЕДИНОЖДЫ
 abstract class Example1
 
+// Открытый класс - точно такой же по функционалу как и обычный, но его можно наследовать
+open class Example2 {
+    fun doSomething() {
+        println("Do something")
+    }
+}
+
 // Наследование одним классом другого
 class Circle(private val radius: Double) : Shape() {
     // override - переопределение метода

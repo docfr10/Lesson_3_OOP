@@ -9,6 +9,7 @@ fun main() {
     honda.setEngine(2.0)
     println(honda.getEngine())
     println(Car.checkWheels())
+    println(bmw.toString())
     // Обращение к lateinit свойству БЕЗ его инициализации влечет за собой
     // ошибку отсутствия инициализации
     bmw.roof = "Yes"
@@ -30,6 +31,16 @@ fun main() {
 
     val rectangle = Rectangle(3.0, 6.0)
     rectangle.describe()
+
+    val button = Button()
+    button.focus()
+    button.click()
+    button.showOff()
+
+    // Создание объекта дата класса
+    val user = User(1, "John")
+
+    val human = Human()
 }
 
 

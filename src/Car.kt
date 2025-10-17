@@ -43,6 +43,12 @@ class Car(
         // Ключевое слово "this" для обращения к СВОЙСТВАМ класса
         this.engine = engine
     }
+
+    // Переопределение системного метода toString
+    override fun toString(): String {
+        return "Свойства класса: ${this.brand}, " +
+                "${this.name}, ${this.color}"
+    }
 }
 
 
